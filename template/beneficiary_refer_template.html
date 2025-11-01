@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Referral Notification</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f9fc;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .email-container {
+      max-width: 600px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .header {
+      text-align: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .header h2 {
+      margin: 0;
+      color: #2a4365;
+    }
+
+    .content {
+      padding-top: 20px;
+    }
+
+    .content p {
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 12px;
+      color: #718096;
+    }
+  </style>
+</head>
+<body>
+  <div class="email-container">
+    <div class="header">
+      <h2>Hospital Referral Notification</h2>
+    </div>
+    <div class="content">
+      <p>Dear <strong>{{ .Name }}</strong>,</p>
+
+      <p>
+        You have been referred for further medical consultation/treatment. Please find the details of your hospital referral in the attached documents.
+      </p>
+
+      <p>We wish you a speedy recovery.</p>
+
+      <p>Regards,<br/><strong>Referral Team</strong></p>
+    </div>
+    <div class="footer">
+      This is an automated message. Please do not reply directly to this email.
+    </div>
+  </div>
+</body>
+</html>

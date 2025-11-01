@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fbeaea;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      border: 1px solid #e74c3c;
+    }
+    h2 {
+      color: #e74c3c;
+    }
+    p {
+      color: #555555;
+      font-size: 16px;
+    }
+    .remarks {
+      margin-top: 15px;
+      padding: 10px;
+      background: #fff2f0;
+      border-left: 4px solid #e74c3c;
+      font-style: italic;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #999999;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Dear {{.Name}},</h2>
+    <p>We regret to inform you that your application has been rejected.</p>
+    <div class="remarks">
+      <strong>Reason:</strong> {{.Remarks}}
+    </div>
+    <p>If you believe this was a mistake or need further clarification, please get in touch with our team.</p>
+
+    <div class="footer">
+      &copy; 2025 Your Organization. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
